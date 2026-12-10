@@ -1,0 +1,4 @@
+senaryo,kare_sayisi,standart_watershed_MAE,icbukeylik_watershed_MAE,hata_azalimi_yuzde
+sparse,15,290.8,42.0,85.6
+touching,15,97.27,34.13,64.9
+clustered,15,105.2,49.33,53.1

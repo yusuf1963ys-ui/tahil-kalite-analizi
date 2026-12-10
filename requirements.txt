@@ -1,0 +1,5 @@
+﻿opencv-python>=5.1.0
+numpy
+scipy
+scikit-image
+matplotlib

@@ -1,0 +1,7 @@
+{
+  "max_defect_px": 5.5,
+  "min_solidity": 0.84,
+  "max_area_ratio": 1.55,
+  "min_peak_dist": 8,
+  "threshold_rel": 0.42
+}

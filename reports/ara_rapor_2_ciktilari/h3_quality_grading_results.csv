@@ -1,0 +1,5 @@
+senaryo,kare_sayisi,sayim_MAE,kirik_MAE,leke_MAE,yabanci_madde_F1,yabanci_madde_AUROC,parti_sinif_dogruluk_yuzde,cpu_sure_ms
+sparse,15,190.8,36.47,18.67,0.956,1.0,80.0,563.1
+touching,15,38.6,7.53,3.2,0.006,0.719,93.3,327.6
+clustered,15,37.87,10.67,4.2,0.0,0.0,73.3,327.2
+GENEL_ORT,45,89.09,18.22,8.69,0.162,0.919,82.2,406.0

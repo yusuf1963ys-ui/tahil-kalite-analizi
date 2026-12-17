@@ -1,0 +1,4 @@
+model,sayim_MAE,kirik_MAE,leke_MAE,yabanci_F1,yabanci_AUROC,parti_sinif_dogruluk_yuzde,gpu_karma_sure_ms,dl_cpu_float32_ms
+M1_Klasik,89.09,18.22,8.69,0.162,0.919,82.2,550.7,0.0
+M2_MobileNetV3,89.09,101.07,1.4,0.0,0.488,88.9,596.0,34.2
+M3_Hibrit,89.09,92.29,1.51,0.055,0.919,88.9,596.0,34.2

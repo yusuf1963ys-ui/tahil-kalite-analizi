@@ -1,0 +1,4 @@
+format,boyut_MB,cpu_65_kirpma_ort_ms,cpu_65_kirpma_p95_ms,val_3sinif_dogruluk_yuzde,fp32_kirpma_karar_uyumu_yuzde,fp32_parti_karar_uyumu_yuzde,nicemleme_modu
+PyTorch_FP32,4.22,29.3,33.5,95.56,100.0,100.0,FP32
+ONNX_FP32,4.12,11.5,12.4,95.56,100.0,100.0,FP32
+ONNX_INT8,1.44,18.5,19.4,94.25,96.27,100.0,Static_QDQ_PW_Only
